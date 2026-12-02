@@ -1,0 +1,38 @@
+{
+ "edition": "20261203 showcase",
+ "source_pictures": "우리집 live sample household ourzip.pages.dev captured 3 Dec 2026",
+ "files": {
+  "ourzip-feature-1-20261203.png": {
+   "bytes": 332926,
+   "sha256": "76c287e13d4a5100ea16f0aae4ce5d37e6c3f474ca64d9243eb2040d0696cc27"
+  },
+  "ourzip-feature-2-20261203.png": {
+   "bytes": 348300,
+   "sha256": "c74f627316956c43b30e3a64d0bde5112af23cb14dfb5ee0a398d514c4ca4f22"
+  },
+  "ourzip-feature-3-20261203.png": {
+   "bytes": 288486,
+   "sha256": "949860dbe6b421eed59ca0e19ec3408318df22132246e57c80bbf2566c6956a3"
+  },
+  "ourzip-film-20261203-9x16.mp4": {
+   "bytes": 8353659,
+   "sha256": "5f8c03335413a6df19c3ca2dfbbcd41e8bb1a71a56fa5d8f2c4bffd10d6769c8"
+  },
+  "ourzip-film-20261203.mp4": {
+   "bytes": 7641094,
+   "sha256": "276f7face03b86de67018c2f87a4b5599be36cf4ec9bddbb58649b41e29c46de"
+  },
+  "ourzip-hero-20261203.png": {
+   "bytes": 187616,
+   "sha256": "22f6b503e5345bb666dbe60c71f0c9a79f51094e126385971ffe3f0511f2dce2"
+  },
+  "ourzip-poster-20261203.png": {
+   "bytes": 291231,
+   "sha256": "00b160b8449f3e36e5e218a83682e99a6197661e3ae16a0c6eba64e428cb610a"
+  },
+  "ourzip-teaser-20261203.gif": {
+   "bytes": 2173291,
+   "sha256": "c33443dcae7782372257290c83b37454518f682c45162c585f936e3ee3128e1f"
+  }
+ }
+}
