@@ -24,9 +24,9 @@ Each spend is shared or personal. Shared records are visible to everyone in the 
 
 A shared calendar holds bills and reminders; the vault keeps the documents a home runs on, with the lease end counted down.
 
-## Development status
+## Availability
 
-우리집 is in development. The sample household at [ourzip.pages.dev](https://ourzip.pages.dev) runs with sample accounts; please don't upload real contracts or receipts there. The source code is private.
+우리집 is in development. The sample household at [ourzip.pages.dev](https://ourzip.pages.dev) runs with sample accounts; please don't upload real contracts or receipts there.
 
 <details>
 <summary>About the film and the pictures</summary>
